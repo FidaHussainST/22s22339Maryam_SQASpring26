@@ -37,7 +37,7 @@ def assess_crop_record(crop_code, yield_tha, input_cost):
             status = "REJECTED"
             recommendation = "Invalid yield value. Must be >= 0."
         elif yield_tha < 2.0:
-            if input_cost > 1500:
+            if input_cost > 1800:
                 status = "REVIEW_REQUIRED"
                 recommendation = "Input cost too high for low yield. Possible data error."
             else:
