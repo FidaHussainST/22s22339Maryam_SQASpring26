@@ -20,7 +20,9 @@ def classify_crop(crop_code):
         2: "Rice",
         3: "Maize",
         4: "Cotton",
-        5: "Sugarcane"
+        5: "Sugarcane",
+        6: "Soybean",
+        7: "Sunflower"
     }
     return crop_map.get(crop_code, "Unknown Crop")
 
